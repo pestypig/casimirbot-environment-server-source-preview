@@ -16,3 +16,7 @@ The [dependency and authority notes](DEPENDENCIES_AND_AUTHORITY.md) describe sta
 ## Consolidated candidate dependency boundaries
 
 The [current dependency disclosure](DEPENDENCY_BOUNDARIES_CURRENT_CANDIDATE.json) names 8 omitted dependencies referenced by this selected preview. These code, documentation and evidence dependencies are not supplied by this repository; their call sites and tests do not make it a standalone build. This disclosure preserves the existing selected-source boundary and does not remove those capabilities from the separate consolidated desktop/domain candidate. Private package receipts, live account/room authority, research evidence, and public release acceptance remain separate checks. This candidate is not published.
+
+## R490 companion chest transfer
+
+Selected companion action choice and native observation adapters for an owner-reviewed chest job. The complete desktop runtime, authority setup, and live provider connection are outside this preview. See the [source inventory](SOURCE_ADDENDUM_R490_RESPONSES_CHEST.json) for the canonical commit and file hashes. The preview is a source selection. The installed Windows test was run in the complete CasimirBot app.

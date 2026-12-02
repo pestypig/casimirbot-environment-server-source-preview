@@ -1,0 +1,14 @@
+{
+  "canonical_commit": "dea42c253d0b996d0766855790ea25a0cff62e3e",
+  "scope": "Selected companion action choice and native observation adapters for an owner-reviewed chest job. The complete desktop runtime, authority setup, and live provider connection are outside this preview.",
+  "files": [
+    {
+      "path": "server/services/environment-connectors/resident-control/companion-resident-chest-job.ts",
+      "sha256": "28c9208aa15cc03772f114c5a20d836ab7c293cbc5a348188f97663d7bd2746e"
+    },
+    {
+      "path": "server/services/environment-connectors/resident-control/companion-resident-desktop-movement-snapshot.ts",
+      "sha256": "aa60f7cd363e667a6b228d02afeee377b6463695ebe58ae8b9384fe63c956547"
+    }
+  ]
+}
